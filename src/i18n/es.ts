@@ -38,5 +38,7 @@ export default {
   'project.crypt.description': 'Clase utilitaria para encriptar y desencriptar valores.',
   'project.ssh-client.description':
     'Un cliente SSH para ejecutar comandos en sesiones interactivas.',
+  'project.mysql-backup.description':
+    'Crear, listar, restaurar y eliminar copia de seguridad MySQL.',
   'project.bouncing-dvd.description': 'Simple animación del logo de DVD rebotando con Canvas.'
 } as const

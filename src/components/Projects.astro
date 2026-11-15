@@ -97,6 +97,14 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
         <NodeJS slot="badge" />
       </ProjectMiniCard> -->
       <ProjectMiniCard
+        title="MySQL Backup"
+        description={dict['project.mysql-backup.description']}
+        imageURL="https://github.com/francolloveras/mysql-backup/blob/main/demo.png?raw=true"
+        codeURL="https://github.com/francolloveras/mysql-backup"
+      >
+        <NodeJS slot="badge" />
+      </ProjectMiniCard>
+      <ProjectMiniCard
         title="Crypt"
         description={dict['project.crypt.description']}
         imageURL="https://github.com/francolloveras/crypt/blob/main/demo.png?raw=true"

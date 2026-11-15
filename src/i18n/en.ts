@@ -38,5 +38,6 @@ export default {
   'project.crypt.description': 'Utility class for encrypting and decrypting values.',
   'project.ssh-client.description':
     'A TypeScript SSH client for running commands in interactive SSH shells.',
+  'project.mysql-backup.description': 'Create, list, restore, and delete MySQL database backups.',
   'project.bouncing-dvd.description': 'A simple DVD bouncing animation using canvas.'
 } as const
