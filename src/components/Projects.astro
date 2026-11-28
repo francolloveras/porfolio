@@ -29,6 +29,16 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
       <TailwindCSS slot="badge" />
     </ProjectCard>
     <ProjectCard
+      title="Next.js Table"
+      description={dict['project.nextjs-table.description']}
+      imageURL="https://github.com/francolloveras/nextjs-table/blob/master/public/demo.png?raw=true"
+      codeURL="https://github.com/francolloveras/nextjs-table"
+      previewURL="https://nextjs-table-eight.vercel.app/"
+    >
+      <NextJS slot="badge" />
+      <TailwindCSS slot="badge" />
+    </ProjectCard>
+    <ProjectCard
       title="Rich Text Editor"
       description={dict['project.rich-text-editor.description']}
       imageURL="https://github.com/francolloveras/rich-text-editor/blob/main/public/demo.png?raw=true"

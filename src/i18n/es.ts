@@ -28,6 +28,8 @@ export default {
     'Prueba de escritura con un selector de idiomas y un temporizador personalizable.',
   'project.form-carousel.description':
     'Formulario de varios pasos creado con React Hook Form y validación Zod.',
+  'project.nextjs-table.description':
+    'Tabla renderizada en el servidor para consultas avanzadas de Prisma ORM.',
   'project.rich-text-editor.description':
     'Editor de texto con atajos de teclado, inserción de enlaces, datos de formulario y manejo de imágenes.',
   'project.spin-wheel.description': 'Juego para agregar y quitar opciones en una ruleta.',
