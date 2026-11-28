@@ -38,6 +38,10 @@
     {
       "source": "/gamepad-tester/:path*",
       "destination": "https://gamepad-tester-kappa.vercel.app/:path*"
+    },
+    {
+      "source": "/nextjs-table/:path*",
+      "destination": "https://nextjs-table-eight.vercel.app/:path*"
     }
   ]
 }
