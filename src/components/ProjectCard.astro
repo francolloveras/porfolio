@@ -17,7 +17,11 @@ const { title, description, imageURL, codeURL, previewURL } = Astro.props
   <div
     class="w-1/2 border border-neutral-700 rounded-lg overflow-hidden transition duration-500 group-hover:scale-105"
   >
-    <img src={imageURL} alt={`${title} demo image.`} class="block h-60 w-full aspect-video" />
+    <img
+      src={imageURL}
+      alt={`${title} demo image.`}
+      class="block w-full aspect-video object-container"
+    />
   </div>
   <div class="w-1/2 space-y-3">
     <h3 class="font-medium text-xl">{title}</h3>
