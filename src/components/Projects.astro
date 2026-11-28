@@ -8,7 +8,7 @@ import NextJS from '@/components/badges/NextJS.astro'
 import TailwindCSS from '@/components/badges/TailwindCSS.astro'
 import HTML from '@/components/badges/HTML.astro'
 import JavaScript from '@/components/badges/JavaScript.astro'
-import ExpressJS from '@/components/badges/ExpressJS.astro'
+import PrismaORM from '@/components/badges/PrismaORM.astro'
 import NodeJS from '@/components/badges/NodeJS.astro'
 import ReactJS from '@/components/badges/ReactJS.astro'
 
@@ -36,7 +36,7 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
       previewURL="https://nextjs-table-eight.vercel.app/"
     >
       <NextJS slot="badge" />
-      <TailwindCSS slot="badge" />
+      <PrismaORM slot="badge" />
     </ProjectCard>
     <ProjectCard
       title="Rich Text Editor"
