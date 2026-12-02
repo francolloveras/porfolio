@@ -19,9 +19,19 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
   <Code slot="icon" class="size-6 inline-block" />
   <div class="mt-8 space-y-8">
     <ProjectCard
+      title="Keep"
+      description={dict['project.keep.description']}
+      imageURL="https://francolloveras.com/keep/demo.png"
+      codeURL="https://github.com/francolloveras/keep"
+      previewURL="https://francolloveras.com/keep"
+    >
+      <ReactJS slot="badge" />
+      <TailwindCSS slot="badge" />
+    </ProjectCard>
+    <ProjectCard
       title="Form carousel"
       description={dict['project.form-carousel.description']}
-      imageURL="https://github.com/francolloveras/form-carousel/blob/main/public/demo.png?raw=true"
+      imageURL="https://francolloveras.com/form-carousel/demo.png"
       codeURL="https://github.com/francolloveras/form-carousel"
       previewURL="https://francolloveras.com/form-carousel"
     >
@@ -31,7 +41,7 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
     <ProjectCard
       title="Next.js Table"
       description={dict['project.nextjs-table.description']}
-      imageURL="https://github.com/francolloveras/nextjs-table/blob/master/public/demo.png?raw=true"
+      imageURL="https://francolloveras.com/nextjs-table/demo.png"
       codeURL="https://github.com/francolloveras/nextjs-table"
       previewURL="https://nextjs-table-eight.vercel.app/"
     >
@@ -41,7 +51,7 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
     <ProjectCard
       title="Rich Text Editor"
       description={dict['project.rich-text-editor.description']}
-      imageURL="https://github.com/francolloveras/rich-text-editor/blob/main/public/demo.png?raw=true"
+      imageURL="https://francolloveras.com/rich-text-editor/demo.png"
       codeURL="https://github.com/francolloveras/rich-text-editor"
       previewURL="https://francolloveras.com/rich-text-editor"
     >
@@ -51,7 +61,7 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
     <ProjectCard
       title="Typing Game"
       description={dict['project.typing-game.description']}
-      imageURL="https://github.com/francolloveras/typing-game/blob/main/demo.png?raw=true"
+      imageURL="https://francolloveras.com/typing-game/demo.png"
       codeURL="https://github.com/francolloveras/typing-game"
       previewURL="https://francolloveras.com/typing-game"
     >
@@ -61,7 +71,7 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
     <ProjectCard
       title="NextJS Recharts"
       description={dict['project.nextjs-recharts.description']}
-      imageURL="https://github.com/francolloveras/nextjs-recharts/blob/master/public/demo.png?raw=true"
+      imageURL="https://francolloveras.com/nextjs-recharts/demo.png"
       codeURL="https://github.com/francolloveras/nextjs-recharts"
       previewURL="https://nextjs-recharts-ivory.vercel.app"
     >
@@ -71,7 +81,7 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
     <ProjectCard
       title="Gamepad Tester"
       description={dict['project.gamepad-tester.description']}
-      imageURL="https://github.com/francolloveras/gamepad-tester/blob/main/public/demo.png?raw=true"
+      imageURL="https://francolloveras.com/gamepad-tester/demo.png"
       codeURL="https://github.com/francolloveras/gamepad-tester"
       previewURL="https://francolloveras.com/gamepad-tester"
     >
@@ -82,7 +92,7 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
       <ProjectMiniCard
         title="Spin Wheel"
         description={dict['project.spin-wheel.description']}
-        imageURL="https://github.com/francolloveras/spin-wheel/blob/main/demo.png?raw=true"
+        imageURL="https://francolloveras.com/spin-wheel/demo.png"
         codeURL="https://github.com/francolloveras/spin-wheel"
         previewURL="https://francolloveras.com/spin-wheel"
       >
@@ -125,7 +135,7 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
       <ProjectMiniCard
         title="Bouncing DVD"
         description={dict['project.bouncing-dvd.description']}
-        imageURL="https://github.com/francolloveras/bouncing-dvd/blob/main/demo.png?raw=true"
+        imageURL="https://francolloveras.com/bouncing-dvd/demo.png"
         codeURL="https://github.com/francolloveras/bouncing-dvd"
         previewURL="https://francolloveras.com/bouncing-dvd"
       >

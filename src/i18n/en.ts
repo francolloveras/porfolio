@@ -26,6 +26,8 @@ export default {
   'projects.title': 'Projects',
   'project.typing-game.description':
     'Test your typing speed with this game that includes a language selector and a customizable timer.',
+  'project.keep.description':
+    'Finance dashboard to control expenses, payment cards, services together in one place.',
   'project.form-carousel.description':
     'A demo of a multi-step Form Carousel build with React Hook Form and Zod validation.',
   'project.nextjs-table.description':
