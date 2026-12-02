@@ -42,6 +42,10 @@
     {
       "source": "/nextjs-table/:path*",
       "destination": "https://nextjs-table-eight.vercel.app/:path*"
+    },
+    {
+      "source": "/keep/:path*",
+      "destination": "https://keep-weld.vercel.app/:path*"
     }
   ]
 }
