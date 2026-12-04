@@ -26,6 +26,8 @@ export default {
   'projects.title': 'Proyectos',
   'project.typing-game.description':
     'Prueba de escritura con un selector de idiomas y un temporizador personalizable.',
+  'project.price-track.description':
+    'Catálogo de productos y seguimiento del historial de precios para productos de Compra Gamer',
   'project.keep.description':
     'Dashboard financiero para controlar gastos, tarjetas de pago y servicios en un solo lugar.',
   'project.form-carousel.description':

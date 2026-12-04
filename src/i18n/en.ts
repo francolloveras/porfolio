@@ -26,6 +26,8 @@ export default {
   'projects.title': 'Projects',
   'project.typing-game.description':
     'Test your typing speed with this game that includes a language selector and a customizable timer.',
+  'project.price-track.description':
+    'Product catalog and price history tracker for Compra Gamer products.',
   'project.keep.description':
     'Finance dashboard to control expenses, payment cards, services together in one place.',
   'project.form-carousel.description':

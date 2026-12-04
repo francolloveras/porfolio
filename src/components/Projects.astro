@@ -19,6 +19,16 @@ const dict = getDictionary(Astro.params.locale as 'en' | 'es')
   <Code slot="icon" class="size-6 inline-block" />
   <div class="mt-8 space-y-8">
     <ProjectCard
+      title="Precios Track"
+      description={dict['project.price-track.description']}
+      imageURL="https://price-trace-pearl.vercel.app/demo.png"
+      codeURL="https://github.com/francolloveras/price-track"
+      previewURL="https://price-trace-pearl.vercel.app/"
+    >
+      <ReactJS slot="badge" />
+      <TailwindCSS slot="badge" />
+    </ProjectCard>
+    <ProjectCard
       title="Keep"
       description={dict['project.keep.description']}
       imageURL="https://francolloveras.com/keep/demo.png"
